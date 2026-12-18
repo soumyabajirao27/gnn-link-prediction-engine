@@ -1,0 +1,29 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Model checkpoints & datasets
+*.pth
+*.pt
+data/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+website/node_modules/
+website/dist/
+website/.vite/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
